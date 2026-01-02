@@ -38,4 +38,5 @@ class Game_control
 
 end
 
+
 Game_control.startGame()
